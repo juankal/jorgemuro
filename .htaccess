@@ -7,7 +7,8 @@ DirectoryIndex index.html
   RewriteCond %{REQUEST_URI} !^/\.well-known/
   RewriteRule ^ https://www.jorgemuro.net%{REQUEST_URI} [R=301,L]
   RewriteRule (^|/)\.(?!well-known(?:/|$)) - [R=404,L]
-  RewriteRule ^(?:AGENTS|CLAUDE)\.md$ - [R=404,L,NC]
+  RewriteRule ^(?:AGENTS|CLAUDE|README)\.md$ - [R=404,L,NC]
+  RewriteRule ^docs(?:/|$) - [R=404,L,NC]
   RewriteRule ^_(?:headers|redirects)$ - [R=404,L,NC]
   RewriteRule ^tests(?:/|$) - [R=404,L,NC]
   RewriteRule ^(modelos|models)/$ /$1 [R=301,L]
